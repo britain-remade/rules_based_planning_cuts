@@ -30,7 +30,7 @@ Savings are rounded to the nearest £100, or the nearest £10 below £1,000.
 
 - **MDO/LDO model:** sites that meet pre-set rules are permitted through a Mayoral Development Order or Local Development Order, rather than each needing an individual planning application.
 - **Time saved:** compared with the baseline model set out earlier in the report.
-- **Underlying data:** Britain Remade analysis of 16,606 planning applications from Serac Technologies data. Applications for fewer than 25 homes, decided between July 2024 and October 2026.
+- **Underlying data:** Britain Remade analysis of 16,606 planning applications from Serac Group data. Applications for fewer than 25 homes, decided between July 2024 and October 2026.
 - **Boroughs shown:** 11 of the 32 London boroughs, plus the London average.
 
 ## Chart specification
@@ -44,13 +44,13 @@ Savings are rounded to the nearest £100, or the nearest £10 below £1,000.
 | Row order | Inner London boroughs first (Tower Hamlets to Westminster), then Outer London (Croydon to Brent), with the London average as the final row. In the CSV the London average is the first row |
 | Number format | Time saved rounded to whole months. Savings shown with thousands separators and no £ sign |
 | Highlights | None |
-| Source line | Source: Britain Remade analysis of 16,606 planning applications, Serac Technologies |
+| Source line | Source: Britain Remade analysis of 16,606 planning applications, Serac Group |
 
 Use your own colours and fonts.
 
 ## Source and permissions
 
-Data supplied by [Serac Technologies](https://seractech.co.uk) and republished with their permission. Analysis by Britain Remade. Please credit **Serac Technologies** as the data source and **Britain Remade** for the analysis.
+Data supplied by [Serac Group](https://www.serac-group.co.uk) and republished with their permission. Analysis by Britain Remade. Please credit **Serac Group** as the data source and **Britain Remade** for the analysis.
 
 ## Contact
 
